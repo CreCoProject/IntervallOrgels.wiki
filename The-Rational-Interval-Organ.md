@@ -81,7 +81,13 @@ https://www.youtube.com/watch?v=S9X9PaN8obg
 https://www.mathsisfun.com/simplifying-fractions.html
 https://www.calculatorsoup.com/calculators/math/fractionssimplify.php
 
-Triangular Waves
+## Triangular Waves
+https://mathworld.wolfram.com/TriangleWave.html
+https://www.wikiwand.com/en/Triangle_wave
+https://handwiki.org/wiki/Triangle_wave
+https://pages.uoregon.edu/emi/13.php
+https://www.statisticshowto.com/triangle-wave-function/
+
 Rectangular Waves
 Sinusoidal Waves
 Comparison of Theories   
