@@ -13,3 +13,9 @@ Over Tones as criteria of Consonance.
 This Script is for another Experiment.
 In this Experience the Basis of the Consonance
 Theory was the Application of esay Rational Divisions.
+
+[[ Rational Interval Organ With Sinusoidal ]]
+Like the last Experiment. This used the theory
+of possible simple Quotients to take the Intervals
+of the Sequence of Tones but now only with
+Sinusoidal Waves.
