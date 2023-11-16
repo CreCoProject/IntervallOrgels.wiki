@@ -69,9 +69,52 @@ https://study.com/academy/lesson/what-is-music-definition-terminology-characteri
 https://www.britannica.com/art/music
 
 ## Components of Music
-Experiments
-Experiments in Music
-Sinusoidal Waves
-Over Tones
-Physics in Music
+https://milnepublishing.geneseo.edu/music-and-the-child/chapter/chapter-2/
+https://juliajooya.com/2020/10/11/what-are-the-8-elements-of-music/
+https://wmich.edu/mus-gened/mus150/Ch1-elements.pdf
+https://en.wikipedia.org/wiki/Elements_of_music
+https://kaitlinbove.com/elements-of-music
+
+## Experiments
+https://de.wikipedia.org/wiki/Experiment
+https://commons.wikimedia.org/wiki/Category:Experiments?uselang=de
+https://de.wikiquote.org/wiki/Experiment
+https://portal.dnb.de/opac.htm?method=simpleSearch&query=4015999-1
+https://plato.stanford.edu/entries/physics-experiment/
+
+## Experiments in Music
+https://en.wikipedia.org/wiki/Experimental_music
+https://curlie.org/Arts/Music/Styles/E/Experimental
+https://www.masterclass.com/articles/experimental-music-guide
+https://experiments.withgoogle.com/search?q=music
+https://www.soundoflife.com/blogs/experiences/experimental-music-origins-and-future
+
+## Sinusoidal Waves
+https://en.wikipedia.org/wiki/Sine_wave
+https://www.sciencedirect.com/topics/chemistry/sinusoidal-wave
+https://www.investopedia.com/terms/s/sinewave.asp
+https://mathematicalmysteries.org/sine-wave/
+https://www.wallstreetmojo.com/sine-wave/
+
+## Over Tones
+https://en.wikipedia.org/wiki/Overtone
+http://www.sengpielaudio.com/calculator-harmonics.htm
+https://www.learner.org/series/exploring-the-world-of-music/timbre-the-color-of-music/
+https://www2.mvcc.edu/users/faculty/jfiore/SoS/work/Overtones.pdf
+https://www.youtube.com/c/overtonesinging
+
+## Physics in Music
+https://sciencing.com/the-physics-of-music-waves-beats-frequencies-13722354.html
+http://physics.bu.edu/~duffy/py105/Music.html
+https://en.wikipedia.org/wiki/Musical_acoustics
+http://www.phys.unsw.edu.au/music/
+https://web.archive.org/web/20010613120620/http://www.public.coe.edu/~jcotting/tcmu/
+
 Physics in Music Sinusoidal 
+
+
+
+
+
+
+
