@@ -11,4 +11,18 @@ In a future Step I will come to a similar
 Experiment with easy Sinusoidal Waves.
 This is also the first Step which I made for
 Comparison with the Over Tone Organ.
- 
+
+Organ
+SuperCollider
+SuperCollider in Music
+Consonance
+Division 
+Numerator
+Denominator
+Simple
+Simple in Math
+Simple Fractions 
+Triangular Waves
+Rectangular Waves
+Sinusoidal Waves
+Comparison of Theories   
