@@ -60,10 +60,34 @@ https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ve
 https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjahvLH68iCAxW-gf0HHSFvB1MQFnoECCgQAQ&url=https%3A%2F%2Fpure.mpg.de%2Frest%2Fitems%2Fitem_3257902%2Fcomponent%2Ffile_3257903%2Fcontent&usg=AOvVaw15gyRpidog3pcYwJwaRJcO&opi=89978449
 https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjahvLH68iCAxW-gf0HHSFvB1MQFnoECCIQAQ&url=https%3A%2F%2Fwww.sciencedirect.com%2Fscience%2Farticle%2Fpii%2FS0960982210003702&usg=AOvVaw1FTkG7U75dzJdNVcAKMm4l&opi=89978449
 
-Resonance
-Fourier
-Fourier Transform
-Fourier Transform in Music
+## Resonance
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiYz4b968iCAxUxhv0HHYpECgsQFnoECCkQAQ&url=https%3A%2F%2Fwww.britannica.com%2Fscience%2Fresonance-vibration&usg=AOvVaw0lDkQ1rlRFtm_w3Xl2RkDQ&opi=89978449
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiYz4b968iCAxUxhv0HHYpECgsQFnoECCcQAQ&url=https%3A%2F%2Fwww.physicsclassroom.com%2Fclass%2Fsound%2FLesson-5%2FResonance&usg=AOvVaw27pU25OVzGJRdULM_tc_hW&opi=89978449
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiYz4b968iCAxUxhv0HHYpECgsQFnoECCYQAQ&url=https%3A%2F%2Fwww.quantamagazine.org%2Fhow-the-physics-of-resonance-shapes-reality-20220126%2F&usg=AOvVaw2ojUjG41kavsxMRt2rdvsg&opi=89978449
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiYz4b968iCAxUxhv0HHYpECgsQFnoECCgQAQ&url=https%3A%2F%2Fstudy.com%2Flearn%2Flesson%2Fresonance-characteristics-causes-theory.html&usg=AOvVaw2tHFsYVLynJgwi9984pizi&opi=89978449
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiYz4b968iCAxUxhv0HHYpECgsQFnoECCsQAQ&url=https%3A%2F%2Fwww.studysmarter.co.uk%2Fexplanations%2Fphysics%2Fwaves-physics%2Fresonance-in-sound-waves%2F&usg=AOvVaw2cFh3JPknZ8E2we5Tb4EXX&opi=89978449
+
+## Fourier
+https://de.wikipedia.org/wiki/Joseph_Fourier
+http://www.genealogy.ams.org/id.php?id=17981
+http://www.thefamouspeople.com/profiles/joseph-fourier-547.php
+http://www-history.mcs.st-and.ac.uk/Biographies/Fourier.html
+https://www.spektrum.de/wissen/joseph-fourier-1768-1830/1156113
+
+## Fourier Transform
+https://en.wikipedia.org/wiki/Fourier_transform
+https://commons.wikimedia.org/wiki/Category:Fourier_transformation
+https://encyclopediaofmath.org/wiki/Fourier_transform
+https://mathworld.wolfram.com/FourierTransform.html
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwj_sv3T7MiCAxVR3QIHHRrbAVEQFnoECBgQAQ&url=https%3A%2F%2Fwww.thefouriertransform.com%2F&usg=AOvVaw3Uos1AIfdiQhVqS6mHOx7k&opi=89978449
+
+## Fourier Transform in Music
+https://avikabra.medium.com/the-application-of-fourier-transforms-in-music-88862f44ed26
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiJtoWa7ciCAxW70AIHHRaeDlAQFnoECCcQAQ&url=https%3A%2F%2Fscholarworks.umt.edu%2Fcgi%2Fviewcontent.cgi%3Farticle%3D1389%26context%3Dtme&usg=AOvVaw07-IGFj7YeHUh8DdW8Zj82&opi=89978449
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiJtoWa7ciCAxW70AIHHRaeDlAQFnoECCUQAQ&url=https%3A%2F%2Fwww.projectrhea.org%2Frhea%2Findex.php%2FFourier_analysis_in_Music&usg=AOvVaw3n1kAZz5dzJDwbPUO4hcF9&opi=89978449
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiJtoWa7ciCAxW70AIHHRaeDlAQFnoECCQQAQ&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FTime%25E2%2580%2593frequency_analysis_for_music_signals&usg=AOvVaw3naMNcTggPCfm3vo1yBeGd&opi=89978449
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiJtoWa7ciCAxW70AIHHRaeDlAQFnoECCkQAQ&url=https%3A%2F%2Flink.springer.com%2Fbook%2F10.1007%2F978-3-319-45581-5&usg=AOvVaw2XFb3bWQSs_Bu7-1fHymGC&opi=89978449
+
 Sinusoidal Waves
 Colors in Music
 Colors of Sounds
