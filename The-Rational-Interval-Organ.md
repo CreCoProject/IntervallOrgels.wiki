@@ -40,12 +40,47 @@ https://www.britannica.com/art/consonance-music
 https://en.wikibooks.org/wiki/Music_Theory/Consonance_and_Dissonance
 https://www.youtube.com/watch?v=DJsmjhSpD3I
 
-Division 
-Numerator
-Denominator
-Simple
-Simple in Math
-Simple Fractions 
+## Division 
+https://en.wikipedia.org/wiki/Division_(mathematics)
+https://planetmath.org/division
+https://web.archive.org/web/20090416010325/http://webhome.idirect.com/~totton/abacus/pages.htm#Division1
+https://web.archive.org/web/20150503005432/http://webhome.idirect.com/%7Etotton/suanpan/sh_div/
+http://www.math.wichita.edu/history/topics/arithmetic.html#div
+
+## Numerator
+https://www.splashlearn.com/math-vocabulary/division/numerator
+https://www.cuemath.com/numbers/numerator/
+http://www.onlinedrumlessons.com/main/lessons-reading-timeSig.htm
+https://steinberg.help/dorico/v2/en/dorico/topics/notation_reference/notation_reference_time_signatures_c.html
+https://www.soundbrenner.com/blog/time-signatures-in-music/
+
+## Denominator
+https://www.splashlearn.com/math-vocabulary/fractions/denominator
+https://www.cuemath.com/numbers/denominator/
+https://www.twinkl.de/teaching-wiki/denominator
+https://www.khanacademy.org/math/cc-third-grade-math/imp-fractions/imp-what-fractions-mean/v/numerator-and-denominator-of-a-fraction
+https://www.mathsisfun.com/definitions/denominator.html
+
+## Simple
+https://www.simple.de/
+https://dict.leo.org/englisch-deutsch/simple
+https://de.wiktionary.org/wiki/simple
+https://en.wiktionary.org/wiki/simple
+
+## Simple in Math
+https://www.youtube.com/channel/UC05_iIGvXue0sR01JNpRHzw
+https://www.sketchengine.eu/documentation/simple-maths/
+https://www.ipracticemath.com/learn/basicmath
+https://en.wikipedia.org/wiki/Simple_Math
+https://www.indeed.com/career-advice/career-development/basic-math-skills
+
+## Simple Fractions 
+https://www.youtube.com/watch?v=AtBUQH8Tkqc
+https://www.youtube.com/watch?v=GvLIEiqxS6s
+https://www.youtube.com/watch?v=S9X9PaN8obg
+https://www.mathsisfun.com/simplifying-fractions.html
+https://www.calculatorsoup.com/calculators/math/fractionssimplify.php
+
 Triangular Waves
 Rectangular Waves
 Sinusoidal Waves
