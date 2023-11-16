@@ -37,10 +37,29 @@ https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ve
 https://web.archive.org/web/20160303203113/http://www.sohl.com/mt/maptone.html
 https://www.youtube.com/watch?v=lsapaauFoUQ
 https://web.archive.org/web/20050411060050/http://dactyl.som.ohio-state.edu/Music829B/bibliography.html
+http://www.lucytune.com/midi_and_keyboard/dissonance.html
 
-Resonance
-Theories of Consonance
-Applications of Consonance in Music
+## Resonance
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjAtszd6siCAxW47LsIHe3ADzUQFnoECC4QAQ&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FResonance&usg=AOvVaw2tQmjpEBN-wkZMfgGhIHNY&opi=89978449
+https://feynmanlectures.caltech.edu/I_23.html
+http://www.lightandmatter.com/html_books/lm/ch18/ch18.html
+http://hyperphysics.phy-astr.gsu.edu/hbase/sound/rescon.html#c1
+http://users.ece.gatech.edu/~mleach/misc/resonance.html
+
+## Theories of Consonance
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiOxcyM68iCAxXtgP0HHTVqC0sQFnoECCEQAQ&url=http%3A%2F%2Fwww.avatar.com.au%2Fcourses%2FPPofM%2Fconsonance%2Fcon1.html&usg=AOvVaw1g0rCxt4-upePI1k2h_z5o&opi=89978449
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiOxcyM68iCAxXtgP0HHTVqC0sQFnoECCIQAQ&url=https%3A%2F%2Fen.wikibooks.org%2Fwiki%2FMusic_Theory%2FConsonance_and_Dissonance&usg=AOvVaw2MPPpaHVtG4PpbXENoROjy&opi=89978449
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiOxcyM68iCAxXtgP0HHTVqC0sQFnoECCMQAQ&url=http%3A%2F%2Fwww.robertcunninghamsmusic.com%2FPDFs%2FHelmholtzs_Theory_of_Consonance.pdf&usg=AOvVaw2VLf_pA08XgWfAMKK8Ha6w&opi=89978449
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiOxcyM68iCAxXtgP0HHTVqC0sQFnoECCYQAQ&url=https%3A%2F%2Fwww.mtsu.edu%2Ffaculty%2Fwroberts%2Fteaching%2Fconsonance.php&usg=AOvVaw0DOeD5HAWYXVHVvpoB6wMa&opi=89978449
+https://www.jstor.org/stable/427328
+
+## Applications of Consonance in Music
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjahvLH68iCAxW-gf0HHSFvB1MQFnoECCQQAQ&url=https%3A%2F%2Fyousician.com%2Fblog%2Fconsonance-dissonance&usg=AOvVaw2MJR5r7xX_GciMNEvqZ1Gt&opi=89978449
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjahvLH68iCAxW-gf0HHSFvB1MQFnoECCUQAQ&url=https%3A%2F%2Fwww.useyourear.com%2Fblog%2Fconsonance-and-dissonance-in-music&usg=AOvVaw3pGX6NEdh82yCGihxurOiE&opi=89978449
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjahvLH68iCAxW-gf0HHSFvB1MQFnoECCEQAQ&url=https%3A%2F%2Ffenix.tecnico.ulisboa.pt%2FdownloadFile%2F1689244997255368%2FExtended%2520Abstract.pdf&usg=AOvVaw3hRX69LDaNt1c7Yf2tODZV&opi=89978449
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjahvLH68iCAxW-gf0HHSFvB1MQFnoECCgQAQ&url=https%3A%2F%2Fpure.mpg.de%2Frest%2Fitems%2Fitem_3257902%2Fcomponent%2Ffile_3257903%2Fcontent&usg=AOvVaw15gyRpidog3pcYwJwaRJcO&opi=89978449
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjahvLH68iCAxW-gf0HHSFvB1MQFnoECCIQAQ&url=https%3A%2F%2Fwww.sciencedirect.com%2Fscience%2Farticle%2Fpii%2FS0960982210003702&usg=AOvVaw1FTkG7U75dzJdNVcAKMm4l&opi=89978449
+
 Resonance
 Fourier
 Fourier Transform
