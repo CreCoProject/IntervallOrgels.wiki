@@ -19,3 +19,9 @@ Like the last Experiment. This used the theory
 of possible simple Quotients to take the Intervals
 of the Sequence of Tones but now only with
 Sinusoidal Waves.
+
+[[ Sinusoidal Master Dividend Interval Organ ]]
+This is another Concept of the Theory of Consonance.
+In this Experiment the Idea is to choose every 
+possible Quotient for the Intervals, when only
+the Denominator of the Quotient is nearly by 1. 
