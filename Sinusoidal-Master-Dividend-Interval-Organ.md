@@ -67,10 +67,56 @@ https://en.wikipedia.org/wiki/Quotient
 https://mathworld.wolfram.com/IntegerDivision.html#:~:text=Integer%20division%20is%20division%20in,and%20is%20the%20floor%20function.
 https://www.iso.org/obp/ui/#iso:std:iso:80000:-1:ed-2:v1:en
 
-Denominator
-Nominator
-Octave Transposition
-Octave as Consonancde
-Over Tone Series
-Intervals in the Over Tone Series
-Physics of the Over Tone Series
+## Denominator
+https://www.collinsdictionary.com/dictionary/english/denominator
+https://www.merriam-webster.com/dictionary/denominator
+https://www.cuemath.com/numbers/denominator/
+https://www.cuemath.com/numbers/numerator-and-denominator/
+
+## Nominator
+https://en.wiktionary.org/wiki/nominator
+https://www.twinkl.de/teaching-wiki/numerator
+https://www.mathsisfun.com/definitions/numerator.html
+https://study.com/learn/lesson/numerator-concept-meaning.html
+https://www.merriam-webster.com/dictionary/numerator
+
+## Octave Transposition
+https://hubguitar.com/sight-reading/octaves-and-transposition
+https://brebru.com/musicroom/theory/lesson18/octavetrans.html
+https://mymusictheory.com/transposition/transposing-at-the-octave/
+https://steinberg.help/cubase_pro/v10.5/en/cubase_nuendo/topics/transpose_functions/transpose_functions_transpose_track_keep_octave_range_r.html
+https://www.youtube.com/watch?v=xCkcaV2tStw
+
+## Octave as Consonance
+https://music.stackexchange.com/questions/21940/are-octaves-fifths-fourths-and-thirds-considered-as-consonant-in-all-music-c
+https://www.britannica.com/art/octave-music
+https://study.com/academy/lesson/octave-definition-function-examples.html
+https://hellomusictheory.com/learn/octaves/
+https://www.classical-music.com/features/musical-terms/octave-meaning
+
+## Over Tone Series
+https://en.wikipedia.org/wiki/Harmonic_series_(music)
+http://www.huygens-fokker.org/docs/intervals.html
+https://musicstudent101.com/46-the-overtone-series.html
+https://www.oberton.org/en/overtone-singing/harmonic-series/
+https://jazz-library.com/articles/overtone-series/
+
+## Intervals in the Over Tone Series
+https://www.youtube.com/watch?v=0lmS5lQ5MSU
+https://www.oberton.org/en/overtone-singing/the-harmonic-series-music/
+https://musicpro.academy/fundamentals/tonality/learn-the-overtone-series/
+https://www.beckydellmusicacademy.co.uk/the-harmonic-series/
+https://jazz-library.com/articles/overtone-series/
+
+## Physics of the Over Tone Series
+https://pages.mtu.edu/~suits/overtone.html
+https://www.britannica.com/science/sound-physics/Overtones
+https://www.youtube.com/watch?v=ZsmDimMxkCo
+https://www.youtube.com/watch?v=0FoA1bBM10M
+
+
+
+
+
+
+
