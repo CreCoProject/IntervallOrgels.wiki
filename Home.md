@@ -25,3 +25,9 @@ This is another Concept of the Theory of Consonance.
 In this Experiment the Idea is to choose every 
 possible Quotient for the Intervals, when only
 the Denominator of the Quotient is nearly by 1. 
+
+[[ Sinusoidal Complement Interval Organ ]]
+This is just another Concept of Consonance. This is
+mostly the strangest Concept of Consonance. Here
+Consonance is tried with a special Aspect of Resonance.
+This is the Concept of Acoustic difference Tones.
