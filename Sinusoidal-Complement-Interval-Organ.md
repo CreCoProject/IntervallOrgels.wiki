@@ -45,13 +45,56 @@ https://web.archive.org/web/20120603082327/http://openbookproject.net/electricCi
 https://commons.wikimedia.org/wiki/Category:Experiments
 https://sciencenotes.org/experiment-definition-in-science/
 
-Experiments in Music
-Acoustic in Physics
-Acoustic in Music
-Acoustic of Instruments
-Acoustic of Organ 
-Difference Tones
-Summation Tones
+## Experiments in Music
+https://en.wikipedia.org/wiki/Experimental_music
+https://www.masterclass.com/articles/experimental-music-guide
+https://study.com/academy/lesson/modern-experimental-music-glass-cage-use-of-silence.html
+https://blog.reverbnation.com/2019/02/07/what-music-experimentation-means/
+http://artsites.ucsc.edu/faculty/cope/experiments.htm
+
+## Acoustic in Physics
+https://en.wikipedia.org/wiki/Acoustics
+http://www.icacommission.org/
+https://euracoustics.org/
+https://www.britannica.com/science/acoustics
+https://byjus.com/physics/acoustics/
+
+## Acoustic in Music
+https://en.wikipedia.org/wiki/Acoustic_music
+https://inacoustic.com/
+https://en.wikipedia.org/wiki/Musical_acoustics
+http://www.phys.unsw.edu.au/music/
+https://www.acoustics.ed.ac.uk/
+
+## Acoustic of Instruments
+https://www.culturebully.com/celebrations/what-instruments-are-considered-acoustic/
+https://link.springer.com/book/10.1007/978-1-4939-3679-3
+https://www.collinsdictionary.com/dictionary/english/acoustic-instrument
+https://professionalcomposers.com/acoustic-instrument-chart/
+https://www.quora.com/What-instruments-are-commonly-used-in-acoustic-music
+
+## Acoustic of Organ
+https://acousticstoday.org/wp-content/uploads/2021/08/Acoustics-of-Organ-Pipes-and-Future-Trends-in-the-Research-Judit-Angster-1.pdf
+http://terhardt.userweb.mwn.de/ter/top/acbass.html
+https://www.parkeyorgans.com/pipe-organ-placement-and-acoustics/
+https://link.springer.com/article/10.1134/S1063771019660011
+
+## Difference Tones
+https://en.wikipedia.org/wiki/Combination_tone
+http://www.faculty.ucr.edu/~eschwitz/SchwitzPapers/TitchDemo030417.htm
+https://web.archive.org/web/20061212152545/http://www.patmissin.com/ffaq/q26.html
+http://www.lifesci.sussex.ac.uk/home/Chris_Darwin/Perception/Lecture_Notes/Hearing4/hearing4.html
+http://miracle.otago.ac.nz/postgrads/tartini/index.html
+
+## Summation Tones
+https://www.britannica.com/art/summation-tone
+
 Strange Theories
 Strange Theories in Music
 SuperCollider 
+
+
+
+
+
+
