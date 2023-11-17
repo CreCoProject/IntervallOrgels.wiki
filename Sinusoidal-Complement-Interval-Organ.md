@@ -88,10 +88,31 @@ http://miracle.otago.ac.nz/postgrads/tartini/index.html
 
 ## Summation Tones
 https://www.britannica.com/art/summation-tone
+https://www.merriam-webster.com/dictionary/summation%20tone
+https://asastandards.org/terms/summation-tone/
+https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100541988
+https://www.youtube.com/watch?v=73_CiAYX00k
 
-Strange Theories
-Strange Theories in Music
-SuperCollider 
+## Strange Theories
+https://www.popularmechanics.com/culture/g35766929/crazy-conspiracy-theories/
+https://www.livescience.com/strange-theories-about-the-universe.html
+https://stories.uq.edu.au/contact-magazine/2021/understanding-the-strange-world-of-conspiracy-theories/index.html
+https://now.northropgrumman.com/5-odd-theories-of-the-universe-that-might-just-be-true
+https://www.youtube.com/watch?v=ClUc8ubSYQ4
+
+## Strange Theories in Music
+https://indiemono.com/the-craziest-music-conspiracy-theories/
+https://www.radiox.co.uk/features/best-musical-hoax-prank-conspiracy-theories/
+https://listverse.com/2021/04/25/top-10-weird-music-conspiracies/
+https://www.youtube.com/watch?v=qUCstto7JJE
+https://www.youtube.com/watch?v=oXWXAGQ1hGw
+
+## SuperCollider
+https://de.wikipedia.org/wiki/SuperCollider
+https://supercollider.github.io/
+https://swiki.hfbk-hamburg.de/MusicTechnology/6
+https://github.com/supercollider/supercollider
+https://www.marekslipek.de/workshop/supercollider/index.html
 
 
 
